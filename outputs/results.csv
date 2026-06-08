@@ -1,0 +1,6 @@
+image_name,predicted_latex,verdict
+eq_01.png,"\mathcal{A}_{H}([z,w])=-\int w^{*}\omega-\int_{0}^{1}H(t,\gamma(t))\,d t.",
+eq_02.png,"\frac{\partial u}{\partial\tau}+J\Big(\frac{\partial u}{\partial t}-X_{H}(t,u)\Big)=0.",
+eq_03.png,\begin{array}{c}{{\circ}}\\ {{\circ}}\\ {{-\circ}}\end{array},
+eq_04.png,\rho(\lambda;a)=\operatorname*{lim}_{i\rightarrow\infty}\rho(H_{i};a).,
+eq_05.png,"\Pi_{0}(1)=\sum_{i=1}^{N}h^{v_{j}}e^{\sqrt{-1}\langle\nu,v_{j}\rangle}T^{\omega(\beta_{j})}[L]\cdot q",
