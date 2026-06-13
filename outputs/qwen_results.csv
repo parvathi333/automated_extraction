@@ -1,0 +1,33 @@
+pdf,page,type,original_text,predicted_latex
+paper1.pdf,1,text-based (display),0  → R β c ( − d c )  →· · · → R β 1 ( − d 1 )  → R  → R/I   → 0,$0 \to R\beta_c(-dc) \to \cdots \to R\beta_1(-d_1) \to R \to R/I \to 0$
+paper1.pdf,1,text-based (display),e ( R/I ) =   1,$e(R/I) = 1$
+paper1.pdf,1,text-based (display),i =1 d i .,$i=1 \sum_{d_i}$
+paper1.pdf,2,text-based (display),i =1 m i   ≤ e ( R/I )  ≤,$i=1 \quad m_i \leq e(R/I) \leq$
+paper1.pdf,2,text-based (display),i =1 M i .,$i=1^{M}i$
+paper1.pdf,2,text-based (display),e ( R/I )  ≤ 1,$e(R/I) \leq 1$
+paper1.pdf,4,text-based (display),i =1 m R/I i ≤ e ( R/I )  ≤ 1,$i=1 \quad mR/i \leq e(R/I) \leq 1$
+paper1.pdf,4,text-based (display),i =1 m R/I i ≤ e ( R/I ) =  e ( R/J )  ≤ 1,$i=1 \quad mR/I_i \leq e(R/I) = e(R/J) \leq 1$
+paper1.pdf,5,text-based (display),27 =   1,$27=1$
+paper1.pdf,5,text-based (display),3! (3)(6)(9)  ≤ e ( S/I ) = 36  ≤ 1,3!(3)(6)(9)\leq e(S/I)=36\leq 1
+paper1.pdf,5,text-based (display),"3! (4)(7)(9) = 42 ,","3!(4)(7)(9)=42,"
+paper1.pdf,5,text-based (inline),) = 36 ≤,= 36 \leq
+paper1.pdf,5,text-based (inline),(4)(7)(9) = 42,$(4)(7)(9)=42$
+paper1.pdf,8,text-based (display),21  ≤ (4)(5)(8),$21 \leq (4)(5)(8)$
+paper1.pdf,8,text-based (inline),The multiplicity corresponding to this Hilbert function is 1+3+6+7+3+1 = 21.,The multiplicity corresponding to this Hilbert function is $1+3+6+7+3+1=21$.
+paper1.pdf,9,text-based (display),"3! (5)(8)(9) = 60 ,","$3!(5)(8)(9)=60,$"
+paper1.pdf,9,text-based (inline),(5)(8)(9) = 60,$(5)(8)(9)=60$
+paper1.pdf,10,text-based (display),e ( S/I )  ≤ 1,$ e \left( \frac{S}{I} \right) \leq 1 $
+paper1.pdf,13,text-based (display),0  −→ I/I ≥ d   −→ R/I ≥ d   −→ R/I   −→ 0 .,$0 \xrightarrow{I/I} I/I \geq d \xrightarrow{R/I} R/I \geq d \xrightarrow{R/I} R/I \xrightarrow{} 0.$
+paper1.pdf,14,text-based (display),"· · · −→ Tor i ( I/I ≥ d , k ) i + d + l   −→ Tor i ( R/I ≥ d , k ) i + d + l   −→ Tor i ( R/I, k ) i + d + l   −→","\cdots \longrightarrow \operatorname{Tor}_i(I/I^{\geq d},k)_{i+d+l} \longrightarrow \operatorname{Tor}_i(R/I^{\geq d},k)_{i+d+l} \longrightarrow \operatorname{Tor}_i(R/I,k)_{i+d+l} \longrightarrow"
+paper1.pdf,14,text-based (display),"Tor i − 1 ( I/I ≥ d , k ) i + d + l   −→· · ·","\text{Tor}_{i-1}(I/I \geqslant d, k)_{i+d+l} \longrightarrow \cdots"
+paper1.pdf,14,text-based (display),"dim k  Tor i ( I/I ≥ d , k ) i + d + l   =  β I/I ≥ d i,i + d + l   = 0 .","\text{dim}_k \operatorname{Tor}^i(I/I_{\geq d}, k)_{i+d+l} = \beta^{I/I_{\geq d}}_{i, i+d+l} = 0."
+paper1.pdf,14,text-based (display),"Tor i ( R/I ≥ d , k ) i + d + l   ∼ = Tor i ( R/I, k ) i + d + l .","\text{Tor}_i(R/I \geqslant d,k)_{i+d+l} \sim= \text{Tor}_i(R/I,k)_{i+d+l}."
+paper1.pdf,14,text-based (display),"β R/I i,i + d + l   =  β R/I ≥ d i,i + d + l .","\beta \frac{R}{I} i_{i,i+d+l} = \beta \frac{R}{I} \geq d i_{i,i+d+l}."
+paper1.pdf,14,text-based (display),"I   = ( a 2 , b 4 , c 5 , ac, bc, ab 2 )  ⊂ S.","I = \left( a^{2}, b^{4}, c^{5}, ac, bc, ab^{2} \right) \subset S"
+paper1.pdf,14,text-based (inline),· · · −→,\cdots \rightarrow
+paper1.pdf,14,text-based (inline),−→· · ·,\vec{a} \cdot \dots
+paper1.pdf,15,text-based (display),e ( R/I )  ≤ e ( R/I ≥ d )  ≤ 1,$e(R/I) \leq e(R/I \geq d) \leq 1$
+paper1.pdf,15,text-based (display),i =1 M R/I ≥ d i .,$i=1 \quad MR/i \geq d_i$
+paper1.pdf,15,text-based (display),e ( R/I )  ≤ e ( R/I ≥ d )  ≤,$e(R/I) \leq e(R/I \geq d)$
+paper1.pdf,15,text-based (display),i =1 M R/I ≥ d i =,$i=1 \quad MR/i \geq d$
+paper1.pdf,16,text-based (inline),) = 31 ≤ 57 =,= 31 \leq 57 =

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "source_pdf": "ncert_dataset.pdf",
+    "total_pages": 2,
+    "pages_scanned": 2,
+    "total_formulas": 5,
+    "model_used": "qwen3.5:9b",
+    "timestamp": "2026-06-12T19:07:06"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "formulas": [
+        {
+          "id": 2,
+          "type": "display",
+          "latex": "\\frac{dy}{dx} = g(x), \\text{ where } y = f(x) ... (1)",
+          "context": "For a given function g find a function such that",
+          "global_id": 1,
+          "page": 1
+        },
+        {
+          "id": 3,
+          "type": "display",
+          "latex": "x^2 - 3x + 3 = 0 ... (1)",
+          "context": "We are already familiar with the equations of the type:",
+          "global_id": 2,
+          "page": 1
+        },
+        {
+          "id": 4,
+          "type": "display",
+          "latex": "\\sin x + \\cos x = 0 ... (2)",
+          "context": "equations involving independent and dependent variables",
+          "global_id": 3,
+          "page": 1
+        },
+        {
+          "id": 5,
+          "type": "display",
+          "latex": "x + y = 7 ... (3)",
+          "context": "Let us consider the equation:",
+          "global_id": 4,
+          "page": 1
+        },
+        {
+          "id": 6,
+          "type": "display",
+          "latex": "x\\frac{dy}{dx} + y = 0 ... (4)",
+          "context": "We see that equations involve independent and dependent variable",
+          "global_id": 5,
+          "page": 1
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "formulas": []
+    }
+  ]
+}
